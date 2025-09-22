@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CitriDent | Gel Dental Natural</title>
+  <style>
+    :root {
+      --verde-agua: #16a085;
+      --verde-claro: #e0f7f5;
+      --naranja: #f39c12;
+      --gris-oscuro: #2c3e50;
+      --blanco: #ffffff;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: var(--verde-claro);
+      color: var(--gris-oscuro);
+    }
+
+    header {
+      background-color: var(--blanco);
+      padding: 30px 20px;
+      text-align: center;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    .logo-container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 15px;
+      margin-bottom: 10px;
+    }
+
+    .texto-logo {
+      font-size: 3.5rem;
+      font-weight: bold;
+      color: var(--verde-agua);
+    }
+
+    .logo {
+      width: 80px;
+      height: auto;
+    }
+
+    nav {
+      background-color: var(--verde-agua);
+      display: flex;
+      justify-content: center;
+    }
+
+    nav a {
+      color: var(--blanco);
+      padding: 14px 20px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background 0.3s ease;
+    }
+
+    nav a:hover {
+      background-color: var(--naranja);
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 40px 20px;
+    }
+
+    section {
+      margin: 30px 0;
+      background-color: var(--blanco);
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      opacity: 0;
+      transform: translateY(30px);
+      transition: all 0.8s ease;
+    }
+
+    section.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    section h2 {
+      color: var(--verde-agua);
+      font-size: 28px;
+      margin-bottom: 15px;
+    }
+
+    section p {
+      font-size: 18px;
+      line-height: 1.6;
+    }
+
+    img {
+      max-width: 100%;
+      border-radius: 10px;
+      box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+      margin: 20px 0;
+      transition: transform 0.3s ease;
+      display: block;
+    }
+
+    img:hover {
+      transform: scale(1.05);
+    }
+
+    footer {
+      background-color: var(--verde-agua);
+      color: var(--blanco);
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+      font-size: 14px;
+    }
+
+    a {
+      color: var(--naranja);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ----- ENCABEZADO ----- -->
+  <header>
+    <div class="logo-container">
+      <span class="texto-logo">CitriDent</span>
+      <img src="lobo.png" alt="Logo CitriDent" class="logo">
+    </div>
+    <p>Gel dental con <strong>Hidroxiapatita</strong>, <strong>Bicarbonato</strong> y <strong>Ácido Cítrico</strong>.</p>
+    <p><em>“Sonríe con ciencia y naturaleza”</em></p>
+  </header>
+
+
+  <!-- ----- MENÚ DE NAVEGACIÓN ----- -->
+  <nav>
+    <a href="paginaone.html">Inicio</a>
+    <a href="about.html">Ingredientes</a>
+    <a href="services.html">Beneficios</a>
+
+  </nav>
+
+  <!-- ----- CONTENIDO PRINCIPAL ----- -->
+  <div class="container">
+
+    <section id="inicio">
+      <h2>Bienvenidos</h2>
+      <p>Bienvenido a <strong>CitriDent</strong>, el gel dental que cuida tu sonrisa con ingredientes naturales y tecnología avanzada. Nuestra misión es ofrecerte una higiene bucal efectiva, segura y respetuosa con tu salud.</p>
+    </section>
+
+    <section id="Ingredientes">
+      <h2>Ingredientes</h2>
+      <p>La fórmula de CitriDent combina <strong>monohidroxiapatita</strong> y <strong>bicarbonato de sodio</strong> para remineralizar el esmalte, reducir la sensibilidad y mejorar el color dental. Además, incorpora <strong>aceite de coco</strong> y <strong>ácido cítrico neutralizado</strong> para una limpieza profunda y una experiencia sensorial refrescante.</p>
+    </section>
+
+    <section id="Beneficios">
+      <h2>Beneficios</h2>
+      <img src="imagen1.jpg" alt="Aplicación del gel dental CitriDent" />
+      <img src="imagen2.jpg" alt="Sonrisa saludable después de usar CitriDent" />
+      <p>CitriDent ofrece beneficios visibles desde las primeras aplicaciones: reducción de sensibilidad, mejora del brillo dental, protección del esmalte y sensación de frescura prolongada.</p>
+    </section>
+
+    <section id="contacto">
+      <h2>Contacto</h2>
+      <p>¿Tienes preguntas o deseas colaborar? Escríbenos a: <a href="mailto:tuemail@ejemplo.com">tuemail@ejemplo.com</a></p>
+      <p>También puedes visitar nuestro perfil en <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a></p>
+    </section>
+
+  </div>
+
+<!-- Sección de Contacto -->
+<div class="contacto">
+  <h2>Contacto</h2>
+  <p>📧 Email: <a href="mailto:contacto@citrident.com">contacto@citrident.com</a></p>
+  <p>📱 Teléfono/WhatsApp: <a href="https://wa.me/51987654321" target="_blank">+51 987 654 321</a></p>
+  <p>🌐 Instagram: <a href="https://instagram.com/citrident_peru" target="_blank">@citrident_peru</a></p>
+
+  <div class="qr">
+    <p>Escanea nuestro QR:</p>
+    <!-- Cambia la URL por la imagen de tu QR -->
+    <img src="qr.jpg" alt="QR de CitriDent" width="150" height="150">
+  </div>
+</div>
+
+<!-- Estilos sugeridos -->
+<style>
+  .contacto {
+    background: #e8f5e9;
+    padding: 25px;
+    margin: 30px auto;
+    border-radius: 10px;
+    text-align: center;
+    max-width: 500px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  }
+  .contacto h2 {
+    color: #2e7d32;
+    margin-bottom: 15px;
+  }
+  .contacto a {
+    color: #00796b;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  .contacto a:hover {
+    text-decoration: underline;
+  }
+  .qr {
+    margin-top: 15px;
+  }
+  .qr img {
+    border: 3px solid #2e7d32;
+    border-radius: 10px;
+  }
+</style>
+
+  <!-- ----- SCRIPT DE ANIMACIÓN ----- -->
+  <script>
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, {
+      threshold: 0.3
+    });
+
+    document.querySelectorAll('section').forEach(section => {
+      observer.observe(section);
+    });
+  </script>
+
+</body>
+</html>

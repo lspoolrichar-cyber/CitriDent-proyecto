@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CitriDent | Gel Dental Natural</title>
+  <style>
+    :root {
+      --verde-agua: #16a085;
+      --verde-claro: #e0f7f5;
+      --naranja: #f39c12;
+      --gris-oscuro: #2c3e50;
+      --gris-claro: #7f8c8d;
+      --blanco: #ffffff;
+      --azul-claro: #00c6ff;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: var(--verde-claro);
+      color: var(--gris-oscuro);
+    }
+
+    header {
+      background: linear-gradient(90deg, var(--verde-agua), var(--azul-claro));
+      color: var(--blanco);
+      padding: 40px 20px;
+      text-align: center;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    .logo-container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 15px;
+      margin-bottom: 10px;
+    }
+
+    .texto-logo {
+      font-size: 3.5rem;
+      font-weight: bold;
+    }
+
+    .logo {
+      width: 80px;
+      height: auto;
+    }
+
+    header p {
+      font-size: 1.2em;
+      margin-top: 10px;
+    }
+
+    nav {
+      background-color: var(--verde-agua);
+      display: flex;
+      justify-content: center;
+      position: relative;
+    }
+
+    nav a {
+      color: var(--blanco);
+      padding: 14px 20px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background 0.3s ease;
+    }
+
+    nav a:hover {
+      background-color: var(--naranja);
+    }
+
+    .menu-item {
+      position: relative;
+    }
+
+    .submenu {
+      display: none;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      background-color: var(--verde-agua);
+      border-radius: 8px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      z-index: 10;
+    }
+
+    .submenu a {
+      display: block;
+      padding: 10px 20px;
+      color: var(--blanco);
+      text-decoration: none;
+      transition: background 0.3s ease;
+    }
+
+    .submenu a:hover {
+      background-color: var(--naranja);
+    }
+
+    .menu-item:hover .submenu {
+      display: block;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 40px 20px;
+    }
+
+    section {
+      margin: 30px 0;
+      background-color: var(--blanco);
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+    }
+
+    section h2 {
+      text-align: center;
+      font-size: 32px;
+      color: var(--gris-oscuro);
+      margin-bottom: 10px;
+    }
+
+    section p.subtitulo {
+      text-align: center;
+      font-size: 18px;
+      color: var(--gris-claro);
+      margin-bottom: 30px;
+    }
+
+    .contenido-dental {
+      max-width: 800px;
+      margin: auto;
+      background-color: var(--blanco);
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+    }
+
+    .contenido-dental p {
+      font-size: 18px;
+      color: var(--gris-oscuro);
+      line-height: 1.8;
+      margin-bottom: 20px;
+    }
+
+    footer {
+      background-color: var(--verde-agua);
+      color: var(--blanco);
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ----- ENCABEZADO ACTUALIZADO ----- -->
+  <header>
+    <div class="logo-container">
+      <span class="texto-logo">CitriDent</span>
+      <img src="lobo.png" alt="Logo de CitriDent" class="logo" />
+    </div>
+    <p>Gel dental con hidroxiapatita y bicarbonato que protege el esmalte, reduce sensibilidad y mejora el color</p>
+    <p><em>“Sonríe con ciencia y naturaleza”</em></p>
+  </header>
+
+  <!-- ----- MENÚ DE NAVEGACIÓN ----- -->
+  <nav>
+    <div class="menu-item">
+      <a href="index.html">Inicio</a>
+    </div>
+    <div class="menu-item">
+      <a href="#">Ingredientes</a>
+      <div class="submenu">
+       
+
+        <a href="equipo.html">Proceso</a>
+      </div>
+    </div>
+    <div class="menu-item">
+      <a href="#">Beneficios</a>
+      <div class="submenu">
+        <a href="Odon.html">Reacciones Químicas</a>
+        <a href="productos.html">Otros productos</a>
+      </div>
+    </div>
+
+  </nav>
+
+  <!-- ----- CONTENIDO PRINCIPAL ----- -->
+  <div class="container">
+    <section>
+      <h2>🦷 Historia de la Problemática Dental</h2>
+      <p class="subtitulo">Comprender el origen del daño bucal para crear soluciones efectivas</p>
+
+      <div class="contenido-dental">
+        <p>
+          Desde tiempos antiguos, el ser humano ha enfrentado problemas dentales como caries, desgaste del esmalte y enfermedades periodontales. Estos trastornos no solo afectan la salud oral, sino también la autoestima, la nutrición y la calidad de vida.
+        </p>
+        <p>
+          El uso excesivo de azúcares, la falta de higiene adecuada y la exposición a productos abrasivos han contribuido al deterioro dental. Aunque existen productos comerciales, muchos contienen químicos agresivos que alteran el equilibrio bucal.
+        </p>
+        <p>
+          Frente a esta realidad, surge la necesidad de desarrollar fórmulas más respetuosas con el cuerpo humano: productos que limpien, protejan y regeneren sin causar daño. Así nace la motivación detrás de <strong>CitriDent</strong>, una propuesta basada en ciencia, empatía y biocompatibilidad.
+        </p>
+      </div>
+    </section>
+  </div>
+
+  <!-- Sección de Contacto -->
+<div class="contacto">
+  <h2>Contacto</h2>
+  <p>📧 Email: <a href="mailto:contacto@citrident.com">contacto@citrident.com</a></p>
+  <p>📱 Teléfono/WhatsApp: <a href="https://wa.me/51987654321" target="_blank">+51 987 654 321</a></p>
+  <p>🌐 Instagram: <a href="https://instagram.com/citrident_peru" target="_blank">@citrident_peru</a></p>
+
+  <div class="qr">
+    <p>Escanea nuestro QR:</p>
+    <!-- Cambia la URL por la imagen de tu QR -->
+    <img src="qr.jpg" alt="QR de CitriDent" width="150" height="150">
+  </div>
+</div>
+
+<!-- Estilos sugeridos -->
+<style>
+  .contacto {
+    background: #e8f5e9;
+    padding: 25px;
+    margin: 30px auto;
+    border-radius: 10px;
+    text-align: center;
+    max-width: 500px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  }
+  .contacto h2 {
+    color: #2e7d32;
+    margin-bottom: 15px;
+  }
+  .contacto a {
+    color: #00796b;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  .contacto a:hover {
+    text-decoration: underline;
+  }
+  .qr {
+    margin-top: 15px;
+  }
+  .qr img {
+    border: 3px solid #2e7d32;
+    border-radius: 10px;
+  }
+</style>
+</body>
+</html>
